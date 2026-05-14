@@ -1,0 +1,19 @@
+? My Super Cool Program
+? Jayden
+
+? Create the Rip sprite.
+sprite rip rip.png
+
+? Create the direction variable.
+number dir 0
+
+? Code in here will run indefinitely.
+forever [
+
+? Change the direction by 1 degree.
+change dir 1
+
+? Set the direction of the Rip sprite to the new angle.
+set_dir rip dir
+
+]
